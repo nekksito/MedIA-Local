@@ -1,0 +1,16 @@
+## Visual Studio / .NET Core gitignore
+bin/
+obj/
+.vs/
+*.user
+*.useros
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+ReportesGuardados/
+*.7z
+*.exe

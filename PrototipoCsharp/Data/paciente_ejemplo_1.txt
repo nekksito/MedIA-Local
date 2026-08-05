@@ -1,0 +1,24 @@
+=== EXPEDIENTE MÉDICO DE URGENCIA ===
+ID Paciente: PAC-2026-08912
+Nombre: Carlos Mendoza
+Edad: 58 años | Sexo: Masculino
+Fecha de Ingreso: 03/08/2026 16:30
+
+SÍNTOMAS PRINCIPALES:
+Paciente refiere dolor insoportable en el centro del pecho (tipo opresivo/pesadez 9/10), iniciado hace aproximadamente 40 minutos mientras descansaba. El dolor se irradia hacia la mandíbula y el brazo izquierdo. Presenta sudoración profusa (diaforesis), náuseas y dificultad severa para respirar (disnea).
+
+SIGNOS VITALES AL INGRESO:
+- Presión Arterial: 165/102 mmHg (Elevada / Crisis Hipertensiva)
+- Frecuencia Cardíaca: 112 bpm (Taquicardia)
+- Frecuencia Respiratoria: 26 rpm (Taquipnea)
+- Saturación de Oxígeno (SpO2): 92% (Desaturación moderada)
+- Temperatura: 36.6 °C
+
+ANTECEDENTES PATOLÓGICOS PERSONALES:
+- Hipertensión Arterial Sistémica (10 años de evolución, tratamiento irregular).
+- Dislipidemia (Hipercolesterolemia).
+- Tabaquismo activo (1 paquete/día durante 25 años).
+- Diabetes Mellitus Tipo 2.
+
+NOTAS ENFERMERÍA DE ENTRADA:
+Paciente pálido, angustiado, llevándose la mano al tórax (signo de Levine positivo). Requiere evaluación inmediata por equipo de trauma shock cardiovascular.

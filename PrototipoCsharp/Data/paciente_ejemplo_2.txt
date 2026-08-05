@@ -1,0 +1,22 @@
+=== EXPEDIENTE MÉDICO DE URGENCIA ===
+ID Paciente: PAC-2026-08915
+Nombre: Maria Elena Gómez
+Edad: 29 años | Sexo: Femenino
+Fecha de Ingreso: 03/08/2026 16:45
+
+SÍNTOMAS PRINCIPALES:
+Paciente acude por cefalea holocraneana tipo pulsátil de intensidad leve-moderada (4/10) de 6 horas de evolución. Manifiesta congestión nasal leve y malestar general. Niega alteración de la visión, niega rigidez de nuca, niega vómitos en proyectil.
+
+SIGNOS VITALES AL INGRESO:
+- Presión Arterial: 118/76 mmHg (Normal)
+- Frecuencia Cardíaca: 74 bpm (Normal)
+- Frecuencia Respiratoria: 16 rpm (Normal)
+- Saturación de Oxígeno (SpO2): 99% (Normal)
+- Temperatura: 37.1 °C (Afebril)
+
+ANTECEDENTES PATOLÓGICOS PERSONALES:
+- Sin enfermedades crónicas conocidas.
+- Alergias: Niega.
+
+NOTAS ENFERMERÍA DE ENTRADA:
+Paciente en buen estado general, consciente, orientada en las 3 esferas (tiempo, espacio y persona). Deambula sin dificultad. Se canaliza a consulta ambulatoria de triaje general.
