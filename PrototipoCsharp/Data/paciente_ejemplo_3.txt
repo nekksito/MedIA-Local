@@ -1,0 +1,24 @@
+=== EXPEDIENTE MÉDICO DE URGENCIA ===
+ID Paciente: PAC-2026-09431
+Nombre: Elena Ramírez Morales
+Edad: 67 años | Sexo: Femenino
+Fecha de Ingreso: 05/08/2026 20:15
+
+SÍNTOMAS PRINCIPALES:
+Paciente anciana traída por familiares debido a estado de somnolencia, desorientación en tiempo y persona, fiebre cuantificada en 39.2 °C de 24 horas de evolución y tos productiva con expectoración herrumbrosa/amarillenta. Familiares refieren que en las últimas 3 horas presenta dificultad respiratoria marcada y sensación de ahogo al hablar.
+
+SIGNOS VITALES AL INGRESO:
+- Presión Arterial: 88/54 mmHg (Hipotensión severa / Shock Séptico inminente)
+- Frecuencia Cardíaca: 124 bpm (Taquicardia marcada)
+- Frecuencia Respiratoria: 30 rpm (Taquipnea severa)
+- Saturación de Oxígeno (SpO2): 88% en aire ambiente (Hipoxemia grave)
+- Temperatura: 39.4 °C (Hipertermia)
+
+ANTECEDENTES PATOLÓGICOS PERSONALES:
+- Enfermedad Pulmonar Obstructiva Crónica (EPOC) moderada.
+- Diabetes Mellitus Tipo 2 (controlada con Metformina).
+- Insuficiencia Renal Crónica Estadio III.
+- Alergia conocida a la Penicilina (Reacción anafiláctica previa).
+
+NOTAS DE ENFERMERÍA DE ENTRADA:
+Paciente confusa, diaforética, con tiraje intercostal y cianosis peribucal leve. Auscultación pulmonar con estertores crepitantes en base derecha. Se activa protocolo de sepsis / Insuficiencia Respiratoria Aguda. Requiere atención médica prioritaria inmediata.

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Text.Json;
@@ -166,25 +166,29 @@ namespace MedIALocal
 
             string ruta1 = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Data", "paciente_ejemplo_1.txt");
             string ruta2 = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Data", "paciente_ejemplo_2.txt");
+            string ruta3 = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Data", "paciente_ejemplo_3.txt");
 
             if (!File.Exists(ruta1))
             {
                 ruta1 = Path.Combine(Directory.GetCurrentDirectory(), "Data", "paciente_ejemplo_1.txt");
                 ruta2 = Path.Combine(Directory.GetCurrentDirectory(), "Data", "paciente_ejemplo_2.txt");
+                ruta3 = Path.Combine(Directory.GetCurrentDirectory(), "Data", "paciente_ejemplo_3.txt");
             }
 
             Console.WriteLine("  Seleccione el expediente a cargar:");
             Console.WriteLine($"  [1] Expediente 1: Emergencia Cardíaca ({Path.GetFileName(ruta1)})");
             Console.WriteLine($"  [2] Expediente 2: Atención Ambulatoria ({Path.GetFileName(ruta2)})");
-            Console.WriteLine("  [3] Ingresar ruta personalizada de archivo .txt");
-            Console.Write("  Opción [1-3]: ");
+            Console.WriteLine($"  [3] Expediente 3: Sepsis / Insuficiencia Respiratoria Aguda ({Path.GetFileName(ruta3)})");
+            Console.WriteLine("  [4] Ingresar ruta personalizada de archivo .txt");
+            Console.Write("  Opción [1-4]: ");
 
             string opt = Console.ReadLine()?.Trim();
             string rutaSeleccionada = opt switch
             {
                 "1" => ruta1,
                 "2" => ruta2,
-                "3" => SolicitarRutaPersonalizada(),
+                "3" => ruta3,
+                "4" => SolicitarRutaPersonalizada(),
                 _ => ruta1
             };
 
