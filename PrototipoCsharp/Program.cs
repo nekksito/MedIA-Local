@@ -95,15 +95,15 @@ namespace MedIALocal
             if (isConnected)
             {
                 Console.ForegroundColor = ConsoleColor.Green;
-                Console.WriteLine("● CONECTADO (http://localhost:11434)");
+                Console.WriteLine("[CONECTADO] (http://localhost:11434)");
             }
             else
             {
                 Console.ForegroundColor = ConsoleColor.DarkYellow;
-                Console.WriteLine("▲ MODO SIMULACIÓN ACTIVO (Servidor Ollama no detectado)");
+                Console.WriteLine("[MODO SIMULACION ACTIVO] (Servidor Ollama no detectado)");
             }
             Console.ResetColor();
-            Console.WriteLine(new string('─', 74));
+            Console.WriteLine(new string('-', 74));
             Console.WriteLine();
         }
 
@@ -287,20 +287,20 @@ namespace MedIALocal
             if (isConnected)
             {
                 Console.ForegroundColor = ConsoleColor.Green;
-                Console.WriteLine("  ✔ Servidor Ollama detectado activamente en http://localhost:11434");
+                Console.WriteLine("  [OK] Servidor Ollama detectado activamente en http://localhost:11434");
                 Console.ResetColor();
 
                 var modelos = await _ollamaService.GetAvailableModelsAsync();
                 Console.WriteLine("\n  Modelos LLM locales instalados:");
                 foreach (var m in modelos)
                 {
-                    Console.WriteLine($"   • {m}");
+                    Console.WriteLine($"   - {m}");
                 }
             }
             else
             {
                 Console.ForegroundColor = ConsoleColor.Yellow;
-                Console.WriteLine("  ▲ Servidor Ollama no detectado en ejecución.");
+                Console.WriteLine("  [AVISO] Servidor Ollama no detectado en ejecución.");
                 Console.WriteLine("  Para habilitar el procesamiento en GPU/CPU local real:");
                 Console.WriteLine("   1. Instala Ollama desde https://ollama.com");
                 Console.WriteLine("   2. Ejecuta en consola: 'ollama run llama3'");
@@ -341,7 +341,7 @@ namespace MedIALocal
                 File.WriteAllText(jsonPath, jsonContent);
 
                 Console.ForegroundColor = ConsoleColor.Green;
-                Console.WriteLine($"\n  ✔ Historial exportado exitosamente en:");
+                Console.WriteLine($"\n  [OK] Historial exportado exitosamente en:");
                 Console.WriteLine($"    {jsonPath}");
                 Console.ResetColor();
             }
