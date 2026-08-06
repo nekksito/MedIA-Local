@@ -1,9 +1,9 @@
-# MedIA-Local: Sistema de Triaje Médico con IA Local (Ollama y C#)
+﻿# MedIA-Local: Sistema de Triaje Médico con IA Local (Ollama y C#)
 
 **Desarrollado por**: Sebastián Alexander Luciano Aquino  
 **Matrícula**: MT-2024-00100  
 **Asignatura**: INF-4350 - Tecnologías de la Inteligencia Artificial  
-**Docente**: Prof. Luis Javier Fortuna Uribe  
+**Docente**: Prof. Luis Javiel Fortuna Uribe  
 **Institución**: Universidad Federico Henríquez y Carvajal (UFHEC) — Campus Metropolitano  
 **Usuario GitHub**: @nekksito  
 **Tecnologías**: C# (.NET 8.0), Ollama REST API, Prompt Engineering (Few-Shot, Chain-of-Thought, System Prompting, Structured JSON).
@@ -83,3 +83,4 @@ PrototipoCsharp/
 ## Licencia y Autoría
 
 Desarrollado por **Sebastián Alexander Luciano Aquino** para el Trabajo Final de INF-4350 en la Universidad UFHEC.
+

@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Text.Json;
@@ -84,7 +84,7 @@ namespace MedIALocal
  │                                                                        │
  │   SISTEMA DE TRIAJE MÉDICO E INTELIGENCIA ARTIFICIAL LOCAL (OLLAMA)    │
  │   Desarrollado por: Sebastián Alexander Luciano Aquino (MT-2024-00100) │
- │   Docente: Prof. Luis Javier Fortuna Uribe | Campus Metropolitano UFHEC │
+ │   Docente: Prof. Luis Javiel Fortuna Uribe | Campus Metropolitano UFHEC │
  └────────────────────────────────────────────────────────────────────────┘");
             Console.ResetColor();
         }
@@ -406,3 +406,4 @@ namespace MedIALocal
         }
     }
 }
+

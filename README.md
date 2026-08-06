@@ -1,9 +1,9 @@
-# MedIA-Local: Sistema Inteligente de Triaje Médico Preliminar y Asistencia Clínica con IA Local
+﻿# MedIA-Local: Sistema Inteligente de Triaje Médico Preliminar y Asistencia Clínica con IA Local
 
 **Estudiante**: Sebastián Alexander Luciano Aquino  
 **Matrícula**: MT-2024-00100  
 **Asignatura**: INF-4350 - Tecnologías de la Inteligencia Artificial  
-**Docente**: Prof. Luis Javier Fortuna Uribe  
+**Docente**: Prof. Luis Javiel Fortuna Uribe  
 **Institución**: Universidad Federico Henríquez y Carvajal (UFHEC) — Campus Metropolitano  
 **Usuario GitHub**: @nekksito  
 **Proyecto**: MedIA-Local: Sistema Inteligente de Triaje Médico Preliminar con Ollama y C#  
@@ -71,3 +71,4 @@ MedIA-Local/
    ```bash
    dotnet run
    ```
+

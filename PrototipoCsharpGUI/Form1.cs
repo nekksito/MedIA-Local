@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -265,7 +265,7 @@ namespace MedIALocalGUI
             });
             pnlStudent.Controls.Add(new Label
             {
-                Text = "Prof. Luis Javier Fortuna Uribe",
+                Text = "Prof. Luis Javiel Fortuna Uribe",
                 Font = new Font("Segoe UI", 7.5f),
                 ForeColor = Theme.TextMuted,
                 Dock = DockStyle.Top,
@@ -836,3 +836,4 @@ namespace MedIALocalGUI
         }
     }
 }
+

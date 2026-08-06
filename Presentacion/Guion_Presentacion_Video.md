@@ -1,9 +1,9 @@
-# Guion Detallado de Grabación de Video - Presentación de Proyecto Final
+﻿# Guion Detallado de Grabación de Video - Presentación de Proyecto Final
 
 **Asignatura**: INF-4350 - Tecnologías de la Inteligencia Artificial  
 **Estudiante**: Sebastián Alexander Luciano Aquino  
 **Matrícula**: MT-2024-00100  
-**Docente**: Prof. Luis Javier Fortuna Uribe  
+**Docente**: Prof. Luis Javiel Fortuna Uribe  
 **Institución**: Universidad Federico Henríquez y Carvajal (UFHEC) — Campus Metropolitano  
 **Título del Trabajo**: MedIA-Local: Sistema Inteligente de Triaje Médico Preliminar y Asistencia Clínica con IA Local (Ollama)  
 **Duración Estimada**: 5 a 7 Minutos  
@@ -16,7 +16,7 @@
 ### Minuto 0:00 - 0:45 | Introducción y Presentación Personal
 * **En pantalla**: Diapositiva 1 (Portada de la presentación con logo de UFHEC).
 * **Guion de presentación**:
-  > "Saludos cordiales al profesor Luis Javier Fortuna Uribe y a todos los presentes. Mi nombre es **Sebastián Alexander Luciano Aquino**, matrícula **MT-2024-00100**, estudiante de la asignatura **INF-4350: Tecnologías de la Inteligencia Artificial** en la Universidad UFHEC, Campus Metropolitano.
+  > "Saludos cordiales al profesor Luis Javiel Fortuna Uribe y a todos los presentes. Mi nombre es **Sebastián Alexander Luciano Aquino**, matrícula **MT-2024-00100**, estudiante de la asignatura **INF-4350: Tecnologías de la Inteligencia Artificial** en la Universidad UFHEC, Campus Metropolitano.
   > El día de hoy tengo el honor de presentarles mi trabajo final titulado **'MedIA-Local: Sistema Inteligente de Triaje Médico Preliminar y Asistencia Clínica con IA Local'**."
 
 ---
@@ -75,3 +75,4 @@
 1. **Documento PDF**: `Documento/Documento_Propuesta_IA_Local_UFHEC.pdf`
 2. **Repositorio de GitHub**: `https://github.com/nekksito/MedIA-Local`
 3. **Enlace al Video**: Subir la grabación a Google Drive, OneDrive o YouTube (Modo Oculto).
+

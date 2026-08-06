@@ -1,4 +1,4 @@
-import os
+﻿import os
 import sys
 from reportlab.lib.pagesizes import letter
 from reportlab.lib import colors
@@ -155,7 +155,7 @@ def build_pdf(filename="Documento_Propuesta_IA_Local_UFHEC.pdf"):
     data_creativa = [
         [Paragraph("<b>Sustentante:</b>", style_body), Paragraph("Sebastián Alexander Luciano Aquino (MT-2024-00100)", style_body)],
         [Paragraph("<b>Asignatura:</b>", style_body), Paragraph("INF-4350 - Tecnologías de la Inteligencia Artificial", style_body)],
-        [Paragraph("<b>Docente:</b>", style_body), Paragraph("Prof. Luis Javier Fortuna Uribe", style_body)],
+        [Paragraph("<b>Docente:</b>", style_body), Paragraph("Prof. Luis Javiel Fortuna Uribe", style_body)],
         [Paragraph("<b>Tecnologías:</b>", style_body), Paragraph("C# (.NET 8.0) | Ollama REST API | Prompt Engineering", style_body)]
     ]
     t_creativa = Table(data_creativa, colWidths=[130, 338])
@@ -187,7 +187,7 @@ def build_pdf(filename="Documento_Propuesta_IA_Local_UFHEC.pdf"):
     data_pres = [
         [Paragraph("<b>Sustentante / Estudiante:</b>", style_body), Paragraph("Sebastián Alexander Luciano Aquino", style_body)],
         [Paragraph("<b>Matrícula:</b>", style_body), Paragraph("MT-2024-00100", style_body)],
-        [Paragraph("<b>Docente:</b>", style_body), Paragraph("Prof. Luis Javier Fortuna Uribe", style_body)],
+        [Paragraph("<b>Docente:</b>", style_body), Paragraph("Prof. Luis Javiel Fortuna Uribe", style_body)],
         [Paragraph("<b>Lugar y Fecha:</b>", style_body), Paragraph("Santo Domingo, República Dominicana<br/>Agosto de 2026", style_body)]
     ]
     t_pres = Table(data_pres, colWidths=[160, 308])
@@ -427,3 +427,4 @@ def build_pdf(filename="Documento_Propuesta_IA_Local_UFHEC.pdf"):
 
 if __name__ == "__main__":
     build_pdf()
+

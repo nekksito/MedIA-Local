@@ -1,7 +1,7 @@
-# Diapositivas de la Presentación - Trabajo Final INF-4350
+﻿# Diapositivas de la Presentación - Trabajo Final INF-4350
 
 **Asignatura**: INF-4350 - Tecnologías de la Inteligencia Artificial  
-**Docente**: Prof. Luis Javier Fortuna Uribe  
+**Docente**: Prof. Luis Javiel Fortuna Uribe  
 **Universidad**: Universidad Federico Henríquez y Carvajal (UFHEC) — Campus Metropolitano  
 **Sustentante**: Sebastián Alexander Luciano Aquino (MT-2024-00100)  
 **Usuario GitHub**: @nekksito  
@@ -15,7 +15,7 @@
 * **Institución**: Universidad Federico Henríquez y Carvajal (UFHEC) — Campus Metropolitano
 * **Asignatura**: INF-4350 - Tecnologías de la Inteligencia Artificial
 * **Sustentante**: Sebastián Alexander Luciano Aquino (Matrícula: MT-2024-00100)
-* **Docente**: Prof. Luis Javier Fortuna Uribe
+* **Docente**: Prof. Luis Javiel Fortuna Uribe
 * **Fecha**: Agosto, 2026
 
 ---
@@ -76,3 +76,4 @@
 * La Inteligencia Artificial Local mediante Ollama y C# demuestra ser una solución robusta, económica y segura para el sector salud.
 * El Prompt Engineering es la clave para lograr respuestas clínicas precisas, estructuradas y auditables.
 * El proyecto sienta las bases para una modernización digital respetuosa de la privacidad de los pacientes.
+
